@@ -6,7 +6,7 @@ Selecione o diretorio correto
 
 ### `npm start`
 
-Abra em seu navegador [http://localhost:3000](http://localhost:3000) to view it in your browser.
+Abra em seu navegador [http://localhost:3000](http://localhost:3000) 
 
 A página será recarregada automaticamamente quando você fizer alterações.
 Você também pode ver erros de lint no console.
