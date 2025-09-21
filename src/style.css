@@ -1,0 +1,151 @@
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #4f94e2; /* cinza azulado suave */
+  margin: 0;
+  padding: 0;
+}
+
+h1, h2, h3 {
+  color: #2c3e50;
+}
+
+div {
+  padding: 20px;
+  max-width: 800px;
+  margin: auto;
+  background-color: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.05);
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+input, select, button {
+  padding: 10px;
+  font-size: 1em;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+button {
+  background-color: #3498db;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  margin: 5px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background-color: #2980b9;
+}
+table {
+  border: 1px solid #ccc;
+}
+
+ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+th {
+  text-transform: uppercase;
+}
+
+li {
+  background-color: #0fa4c9;
+  margin-bottom: 5px;
+  padding: 10px;
+  border-radius: 4px;
+}
+
+label {
+  margin-right: 10px;
+}
+section {
+  background-color: #ffffff;
+  padding: 15px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  box-shadow: 0 0 5px rgba(0,0,0,0.05);
+}
+.header {
+  background-color: #3498db;; /* sem caixa escura */
+  padding: 10px;
+  text-align: center;
+  position: sticky;
+  top: 0px;
+  z-index: 1000;
+}
+section {
+  scroll-margin-top: 80px; /* altura do header */
+}
+
+.header h1 {
+  margin: 0;
+  font-size: 1.8em;
+  color: #ffffff;
+  text-transform: uppercase;
+}
+
+.header nav {
+  margin-top: 10px;
+}
+
+.header nav a {
+  margin: 0 15px;
+  text-decoration: none;
+  color: #ffffff;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+.header nav a:hover {
+  color: #1d6fa5;
+}
+
+
+.container {
+  max-width: 1000px;
+  margin: auto;
+  padding: 20px;
+}
+html {
+  scroll-behavior: smooth;
+}
+
+
+button {
+  background-color: #3498db;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  margin: 5px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+button[style*="red"] {
+  background-color: #e74c3c !important;
+}
+.aprovado {
+  color: green;
+  font-weight: bold;
+}
+
+.reprovado {
+  color: red;
+  font-weight: bold;
+}
